@@ -1,14 +1,14 @@
 {
-  "actualizado": "2026-12-04T16:40:43+00:00",
+  "actualizado": "2026-12-05T16:52:15+00:00",
   "productos_por_tienda": {
-    "Walmart": 16740,
-    "Masxmenos": 14608,
+    "Walmart": 16818,
+    "Masxmenos": 14497,
     "Automercado": 0
   },
   "cruzados_por_nombre": {
     "Automercado": 0
   },
-  "productos_en_comun": 13140,
+  "productos_en_comun": 13146,
   "categorias": [
     "Abarrotes",
     "Alimentos Congelados",
